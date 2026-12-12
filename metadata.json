@@ -1,0 +1,8 @@
+{
+  "name": "Expense Tracker",
+  "description": "Personal finance and expense tracker with real-time cloud sync, monthly budgeting, interactive spending charts, and CSV/PDF report exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
