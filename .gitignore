@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+**/node_modules/
+client/node_modules/
+server/node_modules/
+.gradle/
+**/.gradle/
+
+# Build outputs
+dist/
+**/dist/
+client/dist/
+build/
+**/build/
+coverage/
+**/coverage/
+server/coverage/
+client/coverage/
+.vitest/
+.vercel/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Private uploads & temporary artifacts
+uploads/
+server/uploads/
+tmp/
+*.tmp
+
+# Logs
+logs/
+**/logs/
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
