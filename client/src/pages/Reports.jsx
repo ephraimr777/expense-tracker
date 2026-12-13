@@ -85,11 +85,12 @@ export default function Reports() {
   const dateFormat = user?.dateFormat || "YYYY-MM-DD";
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div className="page-stack">
+      <div className="page-heading">
         <div>
+          <span className="page-eyebrow">YOUR FINANCIAL PICTURE</span>
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
-            Financial Reports &amp; Exports
+            Reports &amp; exports
           </h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">
             Generate monthly, annual, category, budget, and custom financial statements

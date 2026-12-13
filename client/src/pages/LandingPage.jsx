@@ -64,11 +64,11 @@ export default function LandingPage() {
               <TrendingUp className="w-5 h-5" />
             </div>
             <div>
-              <span className="font-bold text-base text-slate-900 dark:text-white">
-                Smart Expense Tracker
+              <span className="font-bold text-base tracking-[0.14em] text-slate-900 dark:text-white">
+                EXPENSIO
               </span>
               <span className="hidden sm:inline-block ml-2 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400">
-                MERN Stack
+                SMART FINANCE
               </span>
             </div>
           </div>
@@ -120,18 +120,18 @@ export default function LandingPage() {
           <div className="lg:col-span-6 space-y-6">
             <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/80 dark:border-indigo-900 text-indigo-700 dark:text-indigo-300 text-xs font-semibold">
               <Sparkles className="w-3.5 h-3.5" />
-              Personal Finance Management System · E_SHAWN PROJECTS
+              EXPENSIO · SMART EXPENSE TRACKER
             </span>
 
             <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-white">
-              Master Every Rupee with{" "}
+              Make every money moment count with{" "}
               <span className="bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-500 bg-clip-text text-transparent">
-                Intelligent Clarity
+                intelligent clarity
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
-              Track income and expenses, enforce monthly budgets, monitor savings goals,
+              EXPENSIO brings income and expenses, monthly budgets, savings goals,
               automate recurring bills, and export publication-grade CSV and PDF reports
               from one cohesive full-stack MERN workspace.
             </p>
@@ -215,7 +215,7 @@ export default function LandingPage() {
       </section>
 
       <footer className="py-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500 dark:text-slate-400">
-        Smart Expense Tracker — Personal Finance Management System · E_SHAWN PROJECTS
+        EXPENSIO — Smart Expense Tracker · E_SHAWN PROJECTS
       </footer>
     </div>
   );

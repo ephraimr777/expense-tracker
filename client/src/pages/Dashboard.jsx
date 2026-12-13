@@ -100,15 +100,16 @@ export default function Dashboard() {
   const yearChoices = [currentYear - 2, currentYear - 1, currentYear, currentYear + 1];
 
   return (
-    <div className="space-y-6">
+    <div className="page-stack dashboard-page">
       {/* Page Header & Period Filter */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="page-heading">
         <div>
+          <span className="page-eyebrow">YOUR MONEY, IN FOCUS</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
-            Financial Dashboard
+            Your overview
           </h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            Real-time overview of balances, budgets, savings, and spending insights
+            A live view of your balances, plans, and spending patterns.
           </p>
         </div>
 
@@ -142,7 +143,7 @@ export default function Dashboard() {
           <button
             type="button"
             onClick={() => setShowAddModal(true)}
-            className="btn px-4 py-2 bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-700 hover:to-cyan-700 text-white text-sm shadow-sm"
+            className="btn dashboard-quick-add px-4 py-2 text-sm"
           >
             <Plus className="w-4 h-4" />
             Add Transaction

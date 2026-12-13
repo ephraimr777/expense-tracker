@@ -1,0 +1,40 @@
+MongoDB Atlas Network Diagnostic
+Date: 2026-12-13
+
+Configuration
+- The application reads the MongoDB connection from MONGODB_URI in server/.env.
+- The URI and all credentials are intentionally omitted from this report.
+- Diagnostics used the existing local configuration. No environment or source files were changed.
+
+Current network results
+- Atlas SRV DNS: succeeded; three member records were returned.
+- Member hostname address resolution: succeeded for all three members.
+- Hostnames and IP addresses are omitted to avoid exposing the cluster identifier.
+
+Per-member checks (port 27017)
+- Atlas member 1: TCP connected; verified TLS failed with ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR.
+- Atlas member 2: TCP connected; verified TLS failed with ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR.
+- Atlas member 3: TCP connected; verified TLS failed with ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR.
+- TLS used normal certificate verification. No certificate-verification bypass was enabled.
+
+Mongoose result
+- Connected: no.
+- Error category: MongooseServerSelectionError.
+- Topology reason: ReplicaSetNoPrimary.
+- Safe message: TLS handshake failed before MongoDB authentication.
+- Authentication reached: no. MongoDB credentials were not tested.
+
+Ordinary HTTPS comparison
+- HTTPS to two public websites succeeded with HTTP 200 using TLS 1.3.
+- This suggests general HTTPS works, while the Atlas TLS path fails. It does not prove which network or endpoint component causes the alert.
+
+Hotspot comparison
+- A hotspot was not connected or tested; these results are from the current network.
+- If the same checks succeed on a hotspot, the original network or its security filtering is the likely cause.
+- If they fail on a hotspot too, investigate the computer TLS environment, endpoint security, or the Atlas connection path.
+- These checks do not establish which component is responsible.
+
+Tests
+- Backend test suite: 33 passed.
+- Frontend test suite: 9 passed.
+- Tests did not use or modify production Atlas data.

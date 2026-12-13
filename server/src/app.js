@@ -35,12 +35,27 @@ export function createApp() {
     .map((s) => s.trim().replace(/\/+$/, ""))
     .filter(Boolean);
 
+  const originLabel = (value) => {
+    try {
+      return new URL(value).origin;
+    } catch {
+      return "(invalid origin)";
+    }
+  };
+
   app.use(
     cors({
       origin(origin, callback) {
         const normalized = origin ? origin.replace(/\/+$/, "") : origin;
         if (!normalized || allowedOrigins.includes(normalized)) {
           return callback(null, true);
+        }
+        if (env.nodeEnv === "development") {
+          console.warn("[CORS] Rejected origin:", originLabel(origin));
+          console.warn(
+            "[CORS] Allowed origins:",
+            allowedOrigins.map(originLabel).join(", ")
+          );
         }
         return callback(new ApiError(403, "Origin not allowed by CORS"));
       },

@@ -52,7 +52,10 @@ export default function IncomeExpenseChart({ data = [], currency = "INR" }) {
               />
               <Bar dataKey="amount" radius={[10, 10, 0, 0]} maxBarSize={72}>
                 {data.map((entry, idx) => (
-                  <Cell key={idx} fill={entry.fill || (idx === 0 ? "#10B981" : "#F43F5E")} />
+                  <Cell
+                    key={idx}
+                    fill={entry.name === "Income" ? "#00D6C5" : "#D66BFF"}
+                  />
                 ))}
               </Bar>
             </BarChart>

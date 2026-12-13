@@ -1,9 +1,9 @@
-# Smart Expense Tracker — Personal Finance Management System (MERN Stack)
+# EXPENSIO — Smart Expense Tracker (MERN Stack)
 
 **Author / Project Brand:** `E_SHAWN PROJECTS`  
 **Original Baseline Repository:** `https://github.com/ephraimr777/expense-tracker`
 
-Smart Expense Tracker is a production-structured, full-stack **MERN** Personal Finance Management System (**MongoDB**, **Express.js**, **React 19**, **Node.js**). It preserves the original `E_SHAWN PROJECTS` identity, INR-first defaults, and glassmorphic design language while providing private multi-user workspaces, real-time financial aggregations, budgeting alerts, automated recurring schedules, an AI Financial Assistant, expense forecasting, subscription tracking, OCR receipt scanning, savings challenges, and CSV/PDF reporting across desktop, tablet, and mobile browsers.
+EXPENSIO is a production-structured, full-stack **MERN** Personal Finance Management System (**MongoDB**, **Express.js**, **React 19**, **Node.js**). It preserves the original `E_SHAWN PROJECTS` credit and INR-first defaults while providing private multi-user workspaces, real-time financial aggregations, budgeting alerts, automated recurring schedules, an AI Financial Assistant, expense forecasting, subscription tracking, OCR receipt scanning, savings challenges, and CSV/PDF reporting across desktop, tablet, and mobile browsers.
 
 ---
 

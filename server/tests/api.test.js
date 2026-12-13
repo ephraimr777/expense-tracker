@@ -31,6 +31,30 @@ afterAll(async () => {
 });
 
 describe("Smart Expense Tracker MERN API", () => {
+  it("allows approved Vite development origins with credentialed CORS and CSRF checks", async () => {
+    for (const origin of [
+      "http://localhost:5173",
+      "http://127.0.0.1:5173",
+      "http://localhost:5174",
+      "http://127.0.0.1:5174",
+    ]) {
+      const healthRes = await request(app)
+        .get("/api/health")
+        .set("Origin", origin);
+
+      expect(healthRes.status).toBe(200);
+      expect(healthRes.headers["access-control-allow-origin"]).toBe(origin);
+      expect(healthRes.headers["access-control-allow-credentials"]).toBe("true");
+
+      const refreshRes = await request(app)
+        .post("/api/auth/refresh")
+        .set("Origin", origin)
+        .set("X-Requested-With", "XMLHttpRequest");
+
+      expect(refreshRes.status).toBe(401);
+    }
+  });
+
   it("1. Health check endpoint responds ok", async () => {
     const res = await request(app).get("/api/health");
     expect(res.status).toBe(200);

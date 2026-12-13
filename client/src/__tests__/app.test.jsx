@@ -14,6 +14,7 @@ import { AuthProvider } from "../context/AuthContext";
 import { ThemeProvider } from "../context/ThemeContext";
 import LandingPage from "../pages/LandingPage";
 import Login from "../pages/Login";
+import Register from "../pages/Register";
 import Settings from "../pages/Settings";
 import ProtectedRoute from "../routes/ProtectedRoute";
 import {
@@ -82,6 +83,21 @@ describe("Routing & Authentication Pages", () => {
     );
     expect(screen.getByText(/Sign in to your account/i)).toBeInTheDocument();
   });
+
+  it("renders branded login and registration forms with accessible password controls", () => {
+    const { unmount } = renderWithProviders(<Login />);
+    expect(screen.getByText("EXPENSIO")).toBeInTheDocument();
+    expect(screen.getByLabelText(/email address/i)).toBeInTheDocument();
+    expect(screen.getByLabelText("Show password")).toBeInTheDocument();
+    unmount();
+
+    renderWithProviders(<Register />);
+    expect(
+      screen.getByRole("heading", { name: "Create your account" })
+    ).toBeInTheDocument();
+    expect(screen.getByLabelText(/full name/i)).toBeInTheDocument();
+    expect(screen.getByRole("progressbar", { name: "Password strength" })).toBeInTheDocument();
+  });
 });
 
 describe("Dashboard & Transaction Components", () => {
@@ -120,7 +136,7 @@ describe("Dashboard & Transaction Components", () => {
       </MemoryRouter>
     );
 
-    expect(screen.getByText(/Available Net Balance/i)).toBeInTheDocument();
+    expect(screen.getByText(/Total balance/i)).toBeInTheDocument();
     expect(screen.getByText(/84.4% used/i)).toBeInTheDocument();
     expect(screen.getByText(/Approaching Budget Ceiling/i)).toBeInTheDocument();
     expect(screen.getByText("18")).toBeInTheDocument();

@@ -4,6 +4,7 @@ import AppLayout from "./components/layouts/AppLayout";
 import { AuthProvider } from "./context/AuthContext";
 import { ThemeProvider } from "./context/ThemeContext";
 import Assistant from "./pages/Assistant";
+import Analytics from "./pages/Analytics";
 import Budgets from "./pages/Budgets";
 import Categories from "./pages/Categories";
 import Challenges from "./pages/Challenges";
@@ -37,6 +38,7 @@ export function AppRoutes() {
       <Route element={<ProtectedRoute />}>
         <Route element={<AppLayout />}>
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/analytics" element={<Analytics />} />
           <Route path="/transactions" element={<Transactions />} />
           <Route path="/transactions/new" element={<TransactionFormPage />} />
           <Route path="/transactions/:id/edit" element={<TransactionFormPage />} />
@@ -69,7 +71,13 @@ export default function App() {
             position="top-right"
             toastOptions={{
               duration: 3500,
-              style: { borderRadius: "12px", fontSize: "13px" },
+              style: {
+                borderRadius: "12px",
+                border: "1px solid rgba(148,163,184,0.18)",
+                background: "#111827",
+                color: "#f8fafc",
+                fontSize: "13px",
+              },
             }}
           />
         </BrowserRouter>

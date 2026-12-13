@@ -1,6 +1,6 @@
 {
-  "name": "Expense Tracker",
-  "description": "Personal finance and expense tracker with real-time cloud sync, monthly budgeting, interactive spending charts, and CSV/PDF report exports.",
+  "name": "EXPENSIO — Smart Expense Tracker",
+  "description": "Premium personal finance and expense tracking with real-time budgeting, spending analytics, savings goals, and CSV/PDF reports.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

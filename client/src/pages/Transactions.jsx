@@ -120,14 +120,15 @@ export default function Transactions() {
   const dateFormat = user?.dateFormat || "YYYY-MM-DD";
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div className="page-stack">
+      <div className="page-heading">
         <div>
+          <span className="page-eyebrow">YOUR LEDGER</span>
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
             Transactions
           </h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            Search, filter, sort, attach receipts, and export your ledger
+            Search, filter, and manage every entry in your financial history.
           </p>
         </div>
 
@@ -159,7 +160,7 @@ export default function Transactions() {
               setEditingTx(null);
               setFormOpen(true);
             }}
-            className="btn px-4 py-2.5 bg-gradient-to-r from-indigo-600 to-cyan-600 text-white text-sm"
+            className="btn dashboard-quick-add px-4 py-2.5 text-sm"
           >
             <Plus className="w-4 h-4" />
             Add Transaction
